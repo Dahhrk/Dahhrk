@@ -1,9 +1,7 @@
-[![dark's studio](assets/banner.svg)](https://darks.studio)
+[![Hello, I'm Dark](assets/banner.svg)](https://darks.studio)
 
 <p align="center">
-	<a href="https://darks.studio"><img alt="Website" src="https://img.shields.io/badge/darks.studio-site-informational?style=flat&amp;logoColor=white&amp;color=white" /></a>
+	<a href="https://darks.studio"><img alt="Website" src="https://img.shields.io/badge/darks.studio-0A0A0A?style=flat-square" /></a>
+	&nbsp;<a href="https://github.com/Dahhrk?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/repos-0A0A0A?style=flat-square" /></a>
+	&nbsp;<img alt="Profile views" src="https://komarev.com/ghpvc/?username=Dahhrk&amp;style=flat-square&amp;color=0A0A0A&amp;label=curious+people" />
 </p>
-
-I build analytics for competitive games, tooling for the servers they run on, and the infrastructure under both. Garry's Mod addons and licensing systems, a Minecraft network, CS2 market intelligence.
-
-Most of the commercial work is private. What is public here is open tooling and the small utilities I use myself.
