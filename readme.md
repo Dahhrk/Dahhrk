@@ -1,4 +1,4 @@
-[![Hello, I'm Dark](assets/header.svg)](https://go.darks.studio/go/site)
+[![Hello, I'm Dark](assets/banner-v2.svg)](https://go.darks.studio/go/site)
 
 <p align="center">
 	<a href="https://go.darks.studio/go/discord"><img alt="Discord" src="https://img.shields.io/badge/Discord-Profile-0A0A0A?style=flat-square&amp;logo=discord&amp;logoColor=5865F2" /></a>
