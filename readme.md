@@ -1,4 +1,4 @@
-[![Hello, I'm Dark](assets/banner.svg)](https://darks.studio)
+[![Hello, I'm Dark](assets/header.svg)](https://darks.studio)
 
 <p align="center">
 	<a href="https://darks.studio"><img alt="Website" src="https://img.shields.io/badge/darks.studio-0A0A0A?style=flat-square" /></a>
