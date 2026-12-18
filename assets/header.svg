@@ -6,8 +6,7 @@
     </linearGradient>
   </defs>
   <rect width="1200" height="300" fill="#0A0A0A"/>
-  <text x="600" y="138" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="68" font-weight="800" letter-spacing="-2" fill="url(#brand)">Hello, I'm Dark</text>
-  <text x="600" y="192" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" fill="#8A8A8A">analytics for competitive games, tooling for the servers they run on,</text>
-  <text x="600" y="222" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" fill="#8A8A8A">and the infrastructure under both</text>
-  <rect x="560" y="248" width="80" height="4" rx="2" fill="url(#brand)"/>
+  <text x="600" y="148" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="68" font-weight="800" letter-spacing="-2" fill="url(#brand)">Hello, I'm Dark</text>
+  <text x="600" y="204" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="24" fill="#8A8A8A">breaking things since 2017</text>
+  <rect x="560" y="240" width="80" height="4" rx="2" fill="url(#brand)"/>
 </svg>
