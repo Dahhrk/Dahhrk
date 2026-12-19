@@ -14,6 +14,17 @@
 <summary>coding time</summary>
 
 <!--START_SECTION:waka-->
+
+```txt
+Total Time: 40 hrs 44 mins
+
+Markdown     24 hrs 55 mins        ███████████████░░░░░░░░░░   59.69 %
+Lua          9 hrs 10 mins         █████▒░░░░░░░░░░░░░░░░░░░   21.97 %
+TypeScript   1 hr 54 mins          █░░░░░░░░░░░░░░░░░░░░░░░░   04.57 %
+PowerShell   1 hr 28 mins          █░░░░░░░░░░░░░░░░░░░░░░░░   03.53 %
+Other        1 hr 1 min            ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.45 %
+```
+
 <!--END_SECTION:waka-->
 
 </details>
