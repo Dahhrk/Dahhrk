@@ -9,22 +9,3 @@
 	&nbsp;<a href="https://go.darks.studio/go/github"><img alt="people who fell for it" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fgo.darks.studio%2Fcount%2Ftotal&amp;query=%24.count&amp;label=people%20who%20fell%20for%20it&amp;color=0A0A0A&amp;style=flat-square&amp;cacheSeconds=60" /></a>
 	&nbsp;<img alt="curious people" src="https://komarev.com/ghpvc/?username=Dahhrk&amp;style=flat-square&amp;color=0A0A0A&amp;label=curious+people" />
 </p>
-
-<details>
-<summary>coding time</summary>
-
-<!--START_SECTION:waka-->
-
-```txt
-Total Time: 40 hrs 44 mins
-
-Markdown     24 hrs 55 mins        ███████████████░░░░░░░░░░   59.69 %
-Lua          9 hrs 10 mins         █████▒░░░░░░░░░░░░░░░░░░░   21.97 %
-TypeScript   1 hr 54 mins          █░░░░░░░░░░░░░░░░░░░░░░░░   04.57 %
-PowerShell   1 hr 28 mins          █░░░░░░░░░░░░░░░░░░░░░░░░   03.53 %
-Other        1 hr 1 min            ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.45 %
-```
-
-<!--END_SECTION:waka-->
-
-</details>
